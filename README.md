@@ -16,7 +16,7 @@
 <p align="center">
   <strong><a href="https://yeezie6.github.io/methor/">Project page</a></strong> &nbsp;·&nbsp;
   <strong><a href="https://arxiv.org/abs/2612.28413">arXiv</a></strong> &nbsp;·&nbsp;
-  <strong><a href="https://yeezie6.github.io/methor/#film">Watch the research film</a></strong>
+  <strong><a href="https://yeezie6.github.io/methor/#film">Watch&nbsp;film</a></strong>
 </p>
 
 <p align="center">
