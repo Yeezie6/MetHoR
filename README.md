@@ -4,24 +4,14 @@
 </h1>
 
 <p align="center">
-  <a href="https://yeezie6.github.io/">Yiqing Wang</a><sup>1,2</sup> ·
-  Congsheng Xu<sup>1,2</sup> ·
-  Dongping Chen<sup>2</sup> ·
-  Yi Yang<sup>1,2</sup> ·
-  Ziheng Xi<sup>2</sup> ·
-  Xiangcheng Liu<sup>2</sup> ·
-  Wei Xiao<sup>2</sup> ·
-  Mingzhe Ye<sup>1,2</sup><br>
-  Wenchao Yue<sup>2</sup> ·
-  Qi Zhang<sup>2</sup> ·
-  Zhisheng Zheng<sup>2</sup> ·
-  Haonan Wang<sup>2</sup> ·
-  Xiaokang Yang<sup>1</sup> ·
-  Zhijie Deng<sup>1</sup> ·
-  Yao Mu<sup>1</sup>
+  <a href="https://yeezie6.github.io/">Yiqing&nbsp;Wang</a><sup>1,2</sup>&emsp;Congsheng&nbsp;Xu<sup>1,2</sup>&emsp;Dongping&nbsp;Chen<sup>2</sup>&emsp;Yi&nbsp;Yang<sup>1,2</sup>&emsp;Ziheng&nbsp;Xi<sup>2</sup><br>
+  Xiangcheng&nbsp;Liu<sup>2</sup>&emsp;Wei&nbsp;Xiao<sup>2</sup>&emsp;Mingzhe&nbsp;Ye<sup>1,2</sup>&emsp;Wenchao&nbsp;Yue<sup>2</sup>&emsp;Qi&nbsp;Zhang<sup>2</sup><br>
+  Zhisheng&nbsp;Zheng<sup>2</sup>&emsp;Haonan&nbsp;Wang<sup>2</sup>&emsp;Xiaokang&nbsp;Yang<sup>1</sup>&emsp;Zhijie&nbsp;Deng<sup>1</sup>&emsp;Yao&nbsp;Mu<sup>1</sup>
 </p>
 
-<p align="center"><sup>1</sup> Shanghai Jiao Tong University &nbsp;·&nbsp; <sup>2</sup> Sharpa Robotics</p>
+<p align="center">
+  <sup>1</sup>&nbsp;Shanghai&nbsp;Jiao&nbsp;Tong&nbsp;University&emsp;&emsp;<sup>2</sup>&nbsp;Sharpa&nbsp;Robotics
+</p>
 
 <p align="center">
   <strong><a href="https://yeezie6.github.io/methor/">Project page</a></strong> &nbsp;·&nbsp;
