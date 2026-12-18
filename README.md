@@ -1,16 +1,19 @@
-<h1 align="center">MetHoR<br>Metric Hand Motion Reconstruction from Egocentric Videos</h1>
+<h1 align="center">
+  <img src="assets/wordmark.svg" width="280" alt="MetHoR"><br>
+  Metric Hand Motion Reconstruction from Egocentric Videos
+</h1>
 
 <p align="center">
   <a href="https://yeezie6.github.io/">Yiqing Wang</a><sup>1,2</sup> ·
   Congsheng Xu<sup>1,2</sup> ·
   Dongping Chen<sup>2</sup> ·
   Yi Yang<sup>1,2</sup> ·
-  Ziheng Xi<sup>2</sup><br>
+  Ziheng Xi<sup>2</sup> ·
   Xiangcheng Liu<sup>2</sup> ·
   Wei Xiao<sup>2</sup> ·
-  Mingzhe Ye<sup>1,2</sup> ·
+  Mingzhe Ye<sup>1,2</sup><br>
   Wenchao Yue<sup>2</sup> ·
-  Qi Zhang<sup>2</sup><br>
+  Qi Zhang<sup>2</sup> ·
   Zhisheng Zheng<sup>2</sup> ·
   Haonan Wang<sup>2</sup> ·
   Xiaokang Yang<sup>1</sup> ·
