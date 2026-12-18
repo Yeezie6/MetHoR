@@ -1,7 +1,7 @@
-<h1 align="center">
+<h2 align="center">
   <img src="assets/wordmark.svg" width="280" alt="MetHoR"><br>
   Metric Hand Motion Reconstruction from Egocentric Videos
-</h1>
+</h2>
 
 <p align="center">
   <a href="https://yeezie6.github.io/">Yiqing&nbsp;Wang</a><sup>1,2</sup>&emsp;Congsheng&nbsp;Xu<sup>1,2</sup>&emsp;Dongping&nbsp;Chen<sup>2</sup>&emsp;Yi&nbsp;Yang<sup>1,2</sup>&emsp;Ziheng&nbsp;Xi<sup>2</sup><br>
@@ -16,7 +16,7 @@
 <p align="center">
   <strong><a href="https://yeezie6.github.io/methor/">Project page</a></strong> &nbsp;·&nbsp;
   <strong><a href="https://arxiv.org/abs/2612.28413">arXiv</a></strong> &nbsp;·&nbsp;
-  <strong><a href="https://yeezie6.github.io/methor/#film">▶ Watch the research film</a></strong>
+  <strong><a href="https://yeezie6.github.io/methor/#film">Watch the research film</a></strong>
 </p>
 
 <p align="center">
